@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-base: "Montserrat", sans-serif;
+
+  --color-text: #3a2a2a;
+
+  --color-bg-main: #fffaf5;
+  --color-bg-soft: #fff0f3;
+  --color-bg-card: #ffffff;
+
+  --color-primary: #e94f7a;
+  --color-secondary: #f6c453;
+  --color-accent: #6fcf97;
+
+  --color-border: #f0dcdc;
+
+  --space-section: 60px;
+  --space-card: 20px;
+}
+
+body {
+  font-family: var(--font-base);
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg-main);
+}
+
+h1,
+h2,
+h3 {
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: var(--color-primary);
+}
+
+h2 {
+  display: inline-block;
+  padding-bottom: 10px;
+  border-bottom: 3px solid var(--color-secondary);
+  color: var(--color-primary);
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 18px;
+  background-color: var(--color-primary);
+  border-radius: 22px;
+}
+
+.brand h1 {
+  font-size: 1.1rem;
+  margin: 0;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.logo img {
+  width: 28px;
+  height: auto;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 8px 14px;
+
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+
+  background-color: var(--color-bg-soft);
+  border-radius: 20px;
+
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+
+nav a:focus {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 2px;
+}
+
+#hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-section) 20px;
+  background-color: var(--color-bg-soft);
+  text-align: center;
+}
+
+#sobre-mi {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-section) 20px;
+  background-color: var(--color-bg-main);
+  text-align: center;
+}
+
+#portfolio {
+  padding: var(--space-section) 20px;
+  background-color: var(--color-bg-soft);
+  text-align: center;
+}
+
+.proyectos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.proyectos article {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  padding: var(--space-card);
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.proyectos article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.proyectos img {
+  width: 100%;
+  height: auto;
+}
+
+#contacto {
+  padding: var(--space-section) 20px;
+  background-color: var(--color-bg-main);
+  text-align: center;
+}
+
+#contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#contacto form div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+#contacto input,
+#contacto textarea {
+  width: 100%;
+  padding: 10px;
+  font-family: inherit;
+
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+#contacto textarea {
+  resize: vertical;
+  min-height: 120px;
+  max-height: 300px;
+}
+
+#contacto button {
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+
+  background-color: var(--color-primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
+
+#contacto button:hover {
+  background-color: var(--color-secondary);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 40px 20px;
+  border-top: 1px solid var(--color-border);
+
+  background-color: var(--color-bg-soft);
+  color: #7a5c5c;
+}
+
+footer nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .proyectos {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio personal de Tony Sugarbyte, inventor de caramelos con sabor personalizable mediante sistemas innovadores.">
+    <meta name="author" content="Tony Sugarbyte">
+    <meta name="keywords"
+        content="Tony Sugarbyte, portfolio personal, inventor, caramelos, sabor personalizable, innovación">
+
+    <title>Tony Sugarbyte -- Portfolio personal</title>
+
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <div class="logo">
+                <img src="assets/images/logo-chupamelo.png" alt="Logo Tony Sugarbyte">
+            </div>
+            <h1>Tony Sugarbyte</h1>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#portfolio">Portfolio personal</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" aria-labelledby="hero-title">
+            <h2 id="hero-title">Tú eliges el sabor del caramelo</h2>
+            <p>
+                Compra el caramelo y elige el sabor que te apetezca en cada momento entre las opciones disponibles.
+            </p>
+        </section>
+
+        <section id="sobre-mi" aria-labelledby="sobre-mi-title">
+            <h2 id="sobre-mi-title">Sobre mí</h2>
+            <p>
+                Soy Tony Sugarbyte, me apasionan las experiencias que producen los diferentes sabores y por eso
+                quise crear un producto en el que no tuvieras que elegir el sabor al comprarlo, sino en el momento
+                de comerlo.
+            </p>
+        </section>
+
+        <section id="portfolio" aria-labelledby="portfolio-title">
+            <h2 id="portfolio-title">Portfolio</h2>
+
+            <div class="proyectos">
+                <article>
+                    <img src="assets/images/chupamelo-fresa-cola-melon-regaliz.png"
+                        alt="Chupachups Chupamélo con botones para elegir sabor fresa, cola, melón o regaliz">
+                    <h3>Chupamélo</h3>
+                    <p>
+                        Chupachups con un sistema en el agarre que permite cambiar el sabor en cualquier momento
+                        entre los sabores disponibles.
+                    </p>
+                </article>
+
+                <article>
+                    <img src="assets/images/agitamelo-cambia-sabor.png"
+                        alt="Agitamélo Chupachups que cambia de sabor al agitarlo">
+                    <h3>Agitamélo</h3>
+                    <p>
+                        Chupachups sabor fresa que, al agitarlo, se vuelve sabor limón y viceversa.
+                    </p>
+                </article>
+
+                <article>
+                    <img src="assets/images/colamelo-cocacola-pepsi.png"
+                        alt="Colamélo caramelo sabor Coca-Cola y/o Pepsi">
+                    <h3>Colamélo</h3>
+                    <p>
+                        Caramelo sabor cola, depende por donde lo abras, es sabor Coca-Cola o Pepsi.
+                    </p>
+                </article>
+
+                <article>
+                    <img src="assets/images/explotamelo-caramelo-acido.png"
+                        alt="Explotamélo caramelo ácido sabor naranja">
+                    <h3>Explotamélo</h3>
+                    <p>
+                        Caramelo sabor naranja que, en su interior, está lleno de polvo ácido.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" aria-labelledby="contacto-title">
+            <h2 id="contacto-title">Contacto</h2>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" minlength="2" maxlength="50" required>
+                    <small>Mínimo 2 y máximo 50 caracteres.</small>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+
+                <div>
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" minlength="10" maxlength="500" required></textarea>
+                    <small>Mínimo 10 y máximo 500 caracteres.</small>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tony Sugarbyte. Todos los derechos reservados.</p>
+        <nav aria-label="Redes sociales">
+            <ul>
+                <li>
+                    <a href="#" title="Instagram de Tony Sugarbyte">
+                        Instagram
+                    </a>
+                </li>
+                <li>
+                    <a href="#" title="X de Tony Sugarbyte">
+                        X
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>
